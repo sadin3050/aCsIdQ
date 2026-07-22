@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>aCsidQ - Online Shopping</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1f2937;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+header h1{
+    color:#00d4ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#00d4ff,#0066ff);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:42px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.hero button{
+    background:white;
+    color:#0066ff;
+    border:none;
+    padding:14px 30px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px;
+    color:#555;
+}
+
+.price{
+    color:#0066ff;
+    font-size:22px;
+    font-weight:bold;
+    padding:15px;
+}
+
+.card button{
+    width:90%;
+    margin:15px;
+    padding:12px;
+    background:#0066ff;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1> aCsidQ ⏻</h1>
+
+<nav>
+<a href="#">Kottakal</a>
+<a href="#">Tirur</a>
+<a href="#">Perinthalmanna</a>
+<a href="#">Valanjeeri</a>
+<a href="#">Malappuram</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>The Quality Of Our Work</h2>
+<p>is a reflection of ourselves.</p>
+<button onclick="alert('Calling Sidheeq 7736884122 !')">Contact aCsidQ</button>
+</section>
+
+<section class="products">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVStUg-frQCCmsM4a8faW5uqVZfkY1UOcW65omOJ9uPQ&s=10" alt="Shoes">
+<h3>Electrician</h3>
+<p>Have No Fear The Electrician Is Hear.</p>
+<div class="price">$1300</div>
+<button onclick="addToCart('Your Electic Request is sent,')">Contact aCsidQ</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoKxu_4b2oyzzbI7rTSKzppSo7-ayvNHTxI1LMz21X5P9gHAZg8W6DnSJx&s=10" alt="Phone">
+<h3>Plumbing</h3>
+<p>Leaks Plugged,Peace Restored.</p>
+<div class="price">$1200</div>
+<button onclick="addToCart('Your Plumbing Request is sent,')">Contact aCsidQ</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaXpRBuJBK8KTECHRN0KQmnIhv3yBQHSe4sHQohxXxYg&s=10" alt="Headphones">
+<h3>Painting</h3>
+<p>Transforming Spaces,One Wall At A Time.</p>
+<div class="price">$1100</div>
+<button onclick="addToCart('Your Painter Request is sent,')">Contact aCsidQ</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2uD-wfguf6ZZ9a5pxyMl0KF8Lpq58-LpSBMn7duZAw&s" alt="Watch">
+<h3>Oter work</h3>
+<p></p>
+<div class="price">$dippent on work</div>
+<button onclick="addToCart('Your Other Work Request is sent,')">Contact aCsidQ</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2016 aCsidQ. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cart = [];
+
+function addToCart(product){
+    cart.push(product);
+    alert(product + " pleas wait!\nItems in cart: " + cart.length);
+}
+</script>
+
+</body>
+</html>
